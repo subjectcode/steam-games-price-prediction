@@ -87,7 +87,7 @@ predicted_price = np.expm1(model_rf_log.predict(sample))
 
 Random Forest dengan log transformation memberikan hasil terbaik pada ketiga metrik evaluasi.
 
-![Perbandingan performa model](images/model_performance.png)
+![Perbandingan performa model](images/model_comparison.png)
 
 ## Feature Importance
 
